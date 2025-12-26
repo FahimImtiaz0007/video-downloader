@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universal Video Downloader</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <!-- Optional Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <h1 class="title">Video Downloader</h1>
+                <p class="subtitle">Download videos from YouTube, Instagram, Twitter, Facebook & more.</p>
+            </div>
+
+            <div class="input-group">
+                <input type="url" id="urlInput" placeholder="Paste video URL here..." required>
+                <button id="analyzeBtn" class="btn">
+                    <span id="btnText">Analyze</span>
+                    <div class="spinner" id="btnSpinner"></div>
+                </button>
+            </div>
+
+            <div id="errorArea" class="error-msg"></div>
+
+            <div id="result-area">
+                <div class="video-info">
+                    <img id="thumb" src="" alt="Thumbnail" class="thumbnail">
+                    <div class="meta">
+                        <h3 id="videoTitle" class="video-title">Video Title</h3>
+                        <span id="videoDuration" class="video-duration">0:00</span>
+                    </div>
+                </div>
+
+                <div id="formatsList" class="options-grid">
+                    <!-- Formats will be injected here -->
+                </div>
+            </div>
+
+            <p style="margin-top: 2rem; font-size: 0.75rem; color: #9ca3af; text-align: center;">
+                By using this tool, you agree not to infringe on copyrighted material. Downloaded content is for
+                personal use only.
+            </p>
+        </div>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+
+</html>
